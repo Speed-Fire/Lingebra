@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Types">
+      <UniqueIdentifier>{65934825-fb11-4623-9722-3c4cf040ca7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C_API">
+      <UniqueIdentifier>{0825276d-cc35-480e-95dd-9950cfd6af6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C_API\Types">
+      <UniqueIdentifier>{3b52251e-c08d-4649-ae12-04eab02ac1bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Alghoritms">
+      <UniqueIdentifier>{5f0bf1a2-f21b-4db8-a5d6-36b7c32cdcf1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Alghoritms\Decompositions">
+      <UniqueIdentifier>{79a71a13-8e84-435b-b0f6-ce1bc42d2056}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Lingebra_export.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="MatrixBase.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="LingebraConcepts.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="DenseMatrix.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="TransposedMatrix.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="c_api.h">
+      <Filter>C_API</Filter>
+    </ClInclude>
+    <ClInclude Include="MatrixWrappers.h">
+      <Filter>C_API\Types</Filter>
+    </ClInclude>
+    <ClInclude Include="MatrixStorage.h">
+      <Filter>C_API\Types</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="MatrixView.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="MatrixOperations.h">
+      <Filter>Alghoritms</Filter>
+    </ClInclude>
+    <ClInclude Include="VectorOperations.h">
+      <Filter>Alghoritms</Filter>
+    </ClInclude>
+    <ClInclude Include="VectorView.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="SubMatrix.h">
+      <Filter>Types</Filter>
+    </ClInclude>
+    <ClInclude Include="copying.h">
+      <Filter>Alghoritms</Filter>
+    </ClInclude>
+    <ClInclude Include="MatrixVectorOperations.h">
+      <Filter>Alghoritms</Filter>
+    </ClInclude>
+    <ClInclude Include="LUDecomposition.h">
+      <Filter>Alghoritms\Decompositions</Filter>
+    </ClInclude>
+    <ClInclude Include="lingebra.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="QRDecomposition.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="c_api.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
